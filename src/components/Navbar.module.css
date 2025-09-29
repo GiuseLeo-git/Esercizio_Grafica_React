@@ -1,0 +1,36 @@
+.navbar {
+  background-color: #822700;
+  color: white;
+  padding: 0.3rem 4rem; /* aumentato il padding orizzontale per spostare tutto verso l'interno */
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  height: 70px;
+}
+
+.logo {
+  font-weight: bold;
+  font-size: 1.8rem;
+  margin: 0; 
+  padding-left: 4rem; /* sposta il logo verso destra */
+}
+
+.cartButton {
+  background-color: #4d1f00;
+  color: white;
+  padding: 0.3rem 1.2rem;
+  border-radius: 20px;
+  border: none;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  cursor: pointer;
+  margin-left: 0rem; /* aumenta spazio a sinistra per spostare tutto verso destra */
+}
+
+.cartCount {
+  background-color: #b34a00;
+  padding: 0.25rem 0.75rem;
+  border-radius: 50%;
+  font-weight: bold;
+}
